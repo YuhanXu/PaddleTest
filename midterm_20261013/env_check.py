@@ -17,7 +17,7 @@ import datetime
 import paddle
 
 print("=" * 68)
-print("  PaddleX 全量推理测试 — 环境自检 (Environment Verification)")
+print("  PaddleTest 可变形状输入张量自动调优测试 — 环境自检 (Environment Verification)")
 print(f"  执行时间 / Timestamp: {datetime.datetime.now().astimezone().strftime('%Y-%m-%d %H:%M:%S %Z (UTC%z)')}")
 print("=" * 68)
 

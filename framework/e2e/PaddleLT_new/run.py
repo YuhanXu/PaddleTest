@@ -35,17 +35,19 @@ if (
         "FLAGS_prim_forward_blacklist": "pd_op.dropout",
     }.items():
         os.environ.setdefault(_k, _v)
-    # libcuda.so.1 位于 /usr/lib64, paddle 位于系统 dist-packages, 均需进程启动时生效; 缺失则带默认环境重启自身
+    # libcuda.so.1 位于 /usr/lib64, 缺失则带默认环境重启自身
+    # 注意: 不再把系统 dist-packages 塞进 PYTHONPATH —— 该目录的 numpy 2.x 会遮蔽
+    # venv(paddle 3.5 + numpy 1.24) 自洽组合, 触发 "numpy.core.multiarray failed to import";
+    # PYTHONPATH 只补框架自身目录(PaddleLT_new), 依赖全部由启动它的解释器(venv python)提供
     _need_restart = False
     if "/usr/lib64" not in os.environ.get("LD_LIBRARY_PATH", "").split(":"):
         os.environ["LD_LIBRARY_PATH"] = "/usr/lib64:" + os.environ.get("LD_LIBRARY_PATH", "")
         _need_restart = True
     _pp = os.environ.get("PYTHONPATH", "")
-    for _p in ("/usr/local/lib/python3.10/dist-packages", os.path.dirname(os.path.abspath(__file__))):
-        if _p and _p not in _pp.split(":"):
-            _pp = (_pp + ":" + _p) if _pp else _p
-            _need_restart = True
-    os.environ["PYTHONPATH"] = _pp
+    _here = os.path.dirname(os.path.abspath(__file__))
+    if _here not in _pp.split(":"):
+        os.environ["PYTHONPATH"] = (_pp + ":" + _here) if _pp else _here
+        _need_restart = True
     if _need_restart:
         os.execv(sys.executable, [sys.executable, os.path.abspath(__file__)] + sys.argv[1:])
 

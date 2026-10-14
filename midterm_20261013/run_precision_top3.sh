@@ -17,7 +17,9 @@ export MIN_GRAPH_SIZE=0 FLAGS_cinn_debug=1 FLAGS_prim_forward_blacklist=pd_op.dr
 export PLT_DEVICE_ID=0 PLT_GET_NV_MEMORY=False PLT_BM_DB=non-db
 export FRAMEWORK=paddle PLT_SET_DEVICE=gpu
 export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH:-}
-export PYTHONPATH=/usr/local/lib/python3.10/dist-packages:$BASE
+# 注意: 只把框架自身目录放进 PYTHONPATH —— 系统 dist-packages 的 numpy 2.x 会遮蔽
+# venv(paddle 3.5 + numpy 1.24) 自洽组合, 触发 matplotlib "numpy.core.multiarray failed to import"
+export PYTHONPATH=$BASE
 cd "$BASE"
 mkdir -p "$LOGS"
 

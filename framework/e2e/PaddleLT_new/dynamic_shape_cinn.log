@@ -1,33 +1,33 @@
-W1013 07:23:29.266896 80307 gpu_resources.cc:114] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 12.9
-I1013 07:23:30.117364 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:30.121304 80307 add_cinn_pass.cc:330] Compiling subgraph with CINN backend ...
-I1013 07:23:30.125696 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 1 ms
-I1013 07:23:30.132628 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:23:30.255460 80466 compiler.cc:208] The CINN auto generated source code will writing into file: "/work/PaddleTest/framework/e2e/PaddleLT_new/cinn_source.cu"
-I1013 07:23:35.443040 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:23:35.443063 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:23:35.445576 80307 pir_interpreter.cc:1601] New Executor is Running ...
-I1013 07:23:35.446158 80307 pir_interpreter.cc:1625] pir interpreter is running by multi-thread mode ...
-I1013 07:23:36.528908 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:36.533993 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:23:36.540632 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:23:41.763736 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:23:41.763772 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:23:42.071135 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:42.076483 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:23:42.083527 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:23:47.454499 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:23:47.454531 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:23:47.598666 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:47.604099 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:23:47.612440 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:23:52.832598 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:23:52.832628 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:23:53.130923 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:53.142989 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 1 ms
-I1013 07:23:53.155256 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:23:58.714473 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:23:58.714500 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+W1020 02:20:59.007148 146589 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.0, Driver API Version: 12.0, Runtime API Version: 12.9
+I1020 02:21:01.732187 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:01.734701 146589 add_cinn_pass.cc:334] Compiling subgraph with CINN backend ...
+I1020 02:21:01.739043 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 1 ms
+I1020 02:21:01.746340 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:01.859580 146816 compiler.cc:222] The CINN auto generated source code will writing into file: "/work/PaddleTest/framework/e2e/PaddleLT_new/cinn_source.cu"
+I1020 02:21:07.173621 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:07.173645 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:07.176571 146589 pir_interpreter.cc:1605] New Executor is Running ...
+I1020 02:21:07.177127 146589 pir_interpreter.cc:1629] pir interpreter is running by multi-thread mode ...
+I1020 02:21:08.827445 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:08.832980 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:08.840054 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:14.093822 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:14.093871 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:14.957866 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:14.963212 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:14.970273 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:20.106603 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:20.106628 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:20.835203 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:20.840996 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:20.848130 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:23.866676 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 3 ] ***** seconds.
+I1020 02:21:23.866701 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:24.535600 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:24.541034 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:24.548147 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:29.757556 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:29.757584 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
 [codegen 计数] CINN 生成源码落盘于: /work/PaddleTest/framework/e2e/PaddleLT_new/cinn_source.cu
 
 ====================================================================================
@@ -35,15 +35,15 @@ CASE: Det_cases/picodet_legacy_model_picodet_l_640_coco/SIR_17.py
 inspec (动态编译入口): [-1, 72, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 72, 88, 88]           PASS                    2  5420.91
-S1-batchx2                [2, 72, 88, 88]           PASS                    0     2.12
-S2-spatial/2              [1, 72, 44, 44]           PASS                    0     1.47
-S3-spatialx1.5            [1, 72, 132, 132]         PASS                    0     1.68
-S4-batchx2-spatial/2      [2, 72, 44, 44]           PASS                    0     1.62
-S5-batchx4                [4, 72, 88, 88]           PASS                    0     2.08
-S6-batchx2(repeat->缓存)    [2, 72, 88, 88]           PASS                    0     1.47
-S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     1.33
-S8-batchx64(大桶)           [64, 72, 88, 88]          PASS                    0     3.56
+S0-baseline               [1, 72, 88, 88]           PASS                    2  5627.99
+S1-batchx2                [2, 72, 88, 88]           PASS                    0    65.70
+S2-spatial/2              [1, 72, 44, 44]           PASS                    0     0.94
+S3-spatialx1.5            [1, 72, 132, 132]         PASS                    0     1.02
+S4-batchx2-spatial/2      [2, 72, 44, 44]           PASS                    0     0.84
+S5-batchx4                [4, 72, 88, 88]           PASS                    0    85.50
+S6-batchx2(repeat->缓存)    [2, 72, 88, 88]           PASS                    0     1.17
+S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     1.11
+S8-batchx64(大桶)           [64, 72, 88, 88]          PASS                    0    95.10
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -63,15 +63,15 @@ CASE: Det_cases/picodet_legacy_model_picodet_m_320_coco/SIR_17.py
 inspec (动态编译入口): [-1, 56, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 56, 48, 48]           PASS                    2  5284.58
-S1-batchx2                [2, 56, 48, 48]           PASS                    0     1.79
-S2-spatial/2              [1, 56, 24, 24]           PASS                    0     1.09
-S3-spatialx1.5            [1, 56, 72, 72]           PASS                    0     1.00
-S4-batchx2-spatial/2      [2, 56, 24, 24]           PASS                    0     0.96
-S5-batchx4                [4, 56, 48, 48]           PASS                    0     0.98
-S6-batchx2(repeat->缓存)    [2, 56, 48, 48]           PASS                    0     1.10
-S7-spatial_min(小桶)        [1, 56, 1, 1]             PASS                    0     0.99
-S8-batchx64(大桶)           [64, 56, 48, 48]          PASS                    0     1.02
+S0-baseline               [1, 56, 48, 48]           PASS                    2  5387.57
+S1-batchx2                [2, 56, 48, 48]           PASS                    0    68.84
+S2-spatial/2              [1, 56, 24, 24]           PASS                    0     0.77
+S3-spatialx1.5            [1, 56, 72, 72]           PASS                    0     0.60
+S4-batchx2-spatial/2      [2, 56, 24, 24]           PASS                    0     0.53
+S5-batchx4                [4, 56, 48, 48]           PASS                    0   105.74
+S6-batchx2(repeat->缓存)    [2, 56, 48, 48]           PASS                    0     0.93
+S7-spatial_min(小桶)        [1, 56, 1, 1]             PASS                    0     0.67
+S8-batchx64(大桶)           [64, 56, 48, 48]          PASS                    0    86.18
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -91,15 +91,15 @@ CASE: Det_cases/picodet_legacy_model_picodet_s_320_coco/SIR_17.py
 inspec (动态编译入口): [-1, 44, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 44, 32, 32]           PASS                    2  5433.99
-S1-batchx2                [2, 44, 32, 32]           PASS                    0     1.39
-S2-spatial/2              [1, 44, 16, 16]           PASS                    0     0.88
-S3-spatialx1.5            [1, 44, 48, 48]           PASS                    0     0.90
-S4-batchx2-spatial/2      [2, 44, 16, 16]           PASS                    0     0.85
-S5-batchx4                [4, 44, 32, 32]           PASS                    0     0.73
-S6-batchx2(repeat->缓存)    [2, 44, 32, 32]           PASS                    0     0.77
-S7-spatial_min(小桶)        [1, 44, 1, 1]             PASS                    0     0.74
-S8-batchx64(大桶)           [64, 44, 32, 32]          PASS                    0     0.71
+S0-baseline               [1, 44, 32, 32]           PASS                    2  5265.01
+S1-batchx2                [2, 44, 32, 32]           PASS                    0    81.55
+S2-spatial/2              [1, 44, 16, 16]           PASS                    0     1.10
+S3-spatialx1.5            [1, 44, 48, 48]           PASS                    0     0.75
+S4-batchx2-spatial/2      [2, 44, 16, 16]           PASS                    0     0.73
+S5-batchx4                [4, 44, 32, 32]           PASS                    0    88.42
+S6-batchx2(repeat->缓存)    [2, 44, 32, 32]           PASS                    0     0.87
+S7-spatial_min(小桶)        [1, 44, 1, 1]             PASS                    0     0.59
+S8-batchx64(大桶)           [64, 44, 32, 32]          PASS                    0    99.63
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -119,18 +119,18 @@ CASE: Det_cases/ttfnet_pafnet_lite_mobilenet_v3_20x_coco/SIR_22.py
 inspec (动态编译入口): [-1, 72, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 72, 44, 44]           PASS                    2  5286.74
-S1-batchx2                [2, 72, 44, 44]           PASS                    0     1.22
-S2-spatial/2              [1, 72, 22, 22]           PASS                    0     0.96
-S3-spatialx1.5            [1, 72, 66, 66]           PASS                    0     1.22
-S4-batchx2-spatial/2      [2, 72, 22, 22]           PASS                    0     1.21
-S5-batchx4                [4, 72, 44, 44]           PASS                    0     1.00
-S6-batchx2(repeat->缓存)    [2, 72, 44, 44]           PASS                    0     1.12
-S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     1.09
-S8-batchx64(大桶)           [64, 72, 44, 44]          PASS                    0     0.99
+S0-baseline               [1, 72, 44, 44]           PASS                    1  3149.74
+S1-batchx2                [2, 72, 44, 44]           PASS                    0    65.02
+S2-spatial/2              [1, 72, 22, 22]           PASS                    0     1.02
+S3-spatialx1.5            [1, 72, 66, 66]           PASS                    0     0.70
+S4-batchx2-spatial/2      [2, 72, 22, 22]           PASS                    0     0.66
+S5-batchx4                [4, 72, 44, 44]           PASS                    0    76.07
+S6-batchx2(repeat->缓存)    [2, 72, 44, 44]           PASS                    0     0.85
+S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     0.68
+S8-batchx64(大桶)           [64, 72, 44, 44]          PASS                    0    79.03
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
-本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
+本 case 新增 codegen 事件: 1 (未命中缓存的 group 数)
 触发 codegen 的 shape:    ['S0-baseline [1, 72, 44, 44]']
 未触发(复用已编译)的 shape:
     S1-batchx2 [2, 72, 44, 44]
@@ -147,40 +147,40 @@ CASE: Det_cases/ssd_ssdlite_mobilenet_v3_large_320_coco/SIR_31.py
 inspec (动态编译入口): [-1, 120, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 120, 40, 40]          PASS                    2  5638.91
-S1-batchx2                [2, 120, 40, 40]          PASS                    0     1.32
-S2-spatial/2              [1, 120, 20, 20]          PASS                    0     1.15
-S3-spatialx1.5            [1, 120, 60, 60]          PASS                    0     1.01
-S4-batchx2-spatial/2      [2, 120, 20, 20]          PASS                    0     1.09
-S5-batchx4                [4, 120, 40, 40]          PASS                    0     1.02
-S6-batchx2(repeat->缓存)    [2, 120, 40, 40]          PASS                    0     1.22
-S7-spatial_min(小桶)        [1, 120, 1, 1]            PASS                    0     1.12
-I1013 07:23:59.107785 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:23:59.113373 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:23:59.129274 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:24:04.724349 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:24:04.724382 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:24:06.132213 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:24:06.137729 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:24:06.145062 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:24:11.570556 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:24:11.570586 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:24:12.166877 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:24:12.172276 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:24:12.179013 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:24:17.492329 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:24:17.492352 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:24:17.899024 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:24:17.904369 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:24:17.919895 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:24:23.372788 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:24:23.372818 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-I1013 07:24:23.567863 80307 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
-I1013 07:24:23.573259 80307 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
-I1013 07:24:23.580017 80307 add_cinn_pass.cc:355] FusionOp count before lowering : *****[ 2 ]*****
-I1013 07:24:29.021724 80307 add_cinn_pass.cc:372] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
-I1013 07:24:29.021754 80307 add_cinn_pass.cc:376] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
-S8-batchx64(大桶)           [64, 120, 40, 40]         PASS                    0     1.08
+S0-baseline               [1, 120, 40, 40]          PASS                    2  5340.52
+S1-batchx2                [2, 120, 40, 40]          PASS                    0    74.60
+S2-spatial/2              [1, 120, 20, 20]          PASS                    0     1.01
+S3-spatialx1.5            [1, 120, 60, 60]          PASS                    0     0.76
+S4-batchx2-spatial/2      [2, 120, 20, 20]          PASS                    0     0.75
+S5-batchx4                [4, 120, 40, 40]          PASS                    0    74.04
+S6-batchx2(repeat->缓存)    [2, 120, 40, 40]          PASS                    0     0.95
+S7-spatial_min(小桶)        [1, 120, 1, 1]            PASS                    0     0.81
+I1020 02:21:30.735307 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:30.741006 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:30.747773 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:36.103960 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:36.103987 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:37.963088 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:37.968958 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:37.976078 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:37.978205 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 0 ] ***** seconds.
+I1020 02:21:37.978214 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:39.052501 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:39.058346 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:39.065521 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:44.220999 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:44.221022 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:45.221974 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:45.227438 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:45.234472 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:50.678977 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:50.679001 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+I1020 02:21:51.439457 146589 auto_layout_pass.cc:66] end IsNeedAllTranspose conv_count_: 0 transpose_count_: 0 transpose_scale_ * transpose_count_: 0
+I1020 02:21:51.445055 146589 build_cinn_pass.cc:71] Time of building group ops (size=25): 0 min 0 s 0 ms
+I1020 02:21:51.452113 146589 add_cinn_pass.cc:359] FusionOp count before lowering : *****[ 2 ]*****
+I1020 02:21:56.710767 146589 add_cinn_pass.cc:376] Time of lowering and compiling program: ***** [ 5 ] ***** seconds.
+I1020 02:21:56.710793 146589 add_cinn_pass.cc:380] Number of ops in the original program is: 27, after lowering it becomes: 12. (compression ratio: 12/27 = 0.444444)
+S8-batchx64(大桶)           [64, 120, 40, 40]         PASS                    0    78.03
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -200,15 +200,15 @@ CASE: Det_cases/yolov3_yolov3_mobilenet_v3_large_ssld_270e_voc/SIR_64.py
 inspec (动态编译入口): [-1, 480, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 480, 38, 38]          PASS                    2  5667.59
-S1-batchx2                [2, 480, 38, 38]          PASS                    0     1.11
-S2-spatial/2              [1, 480, 19, 19]          PASS                    0     1.56
-S3-spatialx1.5            [1, 480, 57, 57]          PASS                    0     0.95
-S4-batchx2-spatial/2      [2, 480, 19, 19]          PASS                    0     1.11
-S5-batchx4                [4, 480, 38, 38]          PASS                    0     0.97
-S6-batchx2(repeat->缓存)    [2, 480, 38, 38]          PASS                    0     1.71
-S7-spatial_min(小桶)        [1, 480, 1, 1]            PASS                    0     1.44
-S8-batchx64(大桶)           [64, 480, 38, 38]         PASS                    0     2.74
+S0-baseline               [1, 480, 38, 38]          PASS                    2  5504.33
+S1-batchx2                [2, 480, 38, 38]          PASS                    0    77.53
+S2-spatial/2              [1, 480, 19, 19]          PASS                    0     0.90
+S3-spatialx1.5            [1, 480, 57, 57]          PASS                    0     0.60
+S4-batchx2-spatial/2      [2, 480, 19, 19]          PASS                    0     0.83
+S5-batchx4                [4, 480, 38, 38]          PASS                    0    96.03
+S6-batchx2(repeat->缓存)    [2, 480, 38, 38]          PASS                    0     0.81
+S7-spatial_min(小桶)        [1, 480, 1, 1]            PASS                    0     0.75
+S8-batchx64(大桶)           [64, 480, 38, 38]         PASS                    0    76.24
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -228,20 +228,21 @@ CASE: Det_cases/centernet_centernet_mbv3_large_140e_coco/SIR_22.py
 inspec (动态编译入口): [-1, 72, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 72, 64, 64]           PASS                    2  5489.39
-S1-batchx2                [2, 72, 64, 64]           PASS                    0     1.33
-S2-spatial/2              [1, 72, 32, 32]           PASS                    0     1.13
-S3-spatialx1.5            [1, 72, 96, 96]           PASS                    0     1.07
-S4-batchx2-spatial/2      [2, 72, 32, 32]           PASS                    0     1.21
-S5-batchx4                [4, 72, 64, 64]           PASS                    0     1.24
-S6-batchx2(repeat->缓存)    [2, 72, 64, 64]           PASS                    0     1.25
-S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     1.22
-S8-batchx64(大桶)           [64, 72, 64, 64]          PASS                    0     1.14
+S0-baseline               [1, 72, 64, 64]           PASS                    0   152.05
+S1-batchx2                [2, 72, 64, 64]           PASS                    0    79.50
+S2-spatial/2              [1, 72, 32, 32]           PASS                    0     0.98
+S3-spatialx1.5            [1, 72, 96, 96]           PASS                    0     1.03
+S4-batchx2-spatial/2      [2, 72, 32, 32]           PASS                    0     1.02
+S5-batchx4                [4, 72, 64, 64]           PASS                    0    86.45
+S6-batchx2(repeat->缓存)    [2, 72, 64, 64]           PASS                    0     1.42
+S7-spatial_min(小桶)        [1, 72, 1, 1]             PASS                    0     1.13
+S8-batchx64(大桶)           [64, 72, 64, 64]          PASS                    0    85.10
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
-本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
-触发 codegen 的 shape:    ['S0-baseline [1, 72, 64, 64]']
+本 case 新增 codegen 事件: 0 (全部命中编译缓存)
+触发 codegen 的 shape:    []
 未触发(复用已编译)的 shape:
+    S0-baseline [1, 72, 64, 64]
     S1-batchx2 [2, 72, 64, 64]
     S2-spatial/2 [1, 72, 32, 32]
     S3-spatialx1.5 [1, 72, 96, 96]
@@ -256,15 +257,15 @@ CASE: Det_cases/ppyolo_ppyolo_tiny_650e_coco/SIR_31.py
 inspec (动态编译入口): [-1, 64, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 64, 56, 56]           PASS                    2  5373.95
-S1-batchx2                [2, 64, 56, 56]           PASS                    0     0.98
-S2-spatial/2              [1, 64, 28, 28]           PASS                    0     0.90
-S3-spatialx1.5            [1, 64, 84, 84]           PASS                    0     0.76
-S4-batchx2-spatial/2      [2, 64, 28, 28]           PASS                    0     0.77
-S5-batchx4                [4, 64, 56, 56]           PASS                    0     0.96
-S6-batchx2(repeat->缓存)    [2, 64, 56, 56]           PASS                    0     1.38
-S7-spatial_min(小桶)        [1, 64, 1, 1]             PASS                    0     1.31
-S8-batchx64(大桶)           [64, 64, 56, 56]          PASS                    0     1.22
+S0-baseline               [1, 64, 56, 56]           PASS                    2  5341.77
+S1-batchx2                [2, 64, 56, 56]           PASS                    0    88.56
+S2-spatial/2              [1, 64, 28, 28]           PASS                    0     1.43
+S3-spatialx1.5            [1, 64, 84, 84]           PASS                    0     0.85
+S4-batchx2-spatial/2      [2, 64, 28, 28]           PASS                    0     0.66
+S5-batchx4                [4, 64, 56, 56]           PASS                    0    69.76
+S6-batchx2(repeat->缓存)    [2, 64, 56, 56]           PASS                    0     0.91
+S7-spatial_min(小桶)        [1, 64, 1, 1]             PASS                    0     0.75
+S8-batchx64(大桶)           [64, 64, 56, 56]          PASS                    0    78.59
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -284,15 +285,15 @@ CASE: Det_cases/ppyolo_ppyolo_mbv3_small_coco/SIR_49.py
 inspec (动态编译入口): [-1, 240, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 240, 20, 20]          PASS                    2  5523.14
-S1-batchx2                [2, 240, 20, 20]          PASS                    0     0.95
+S0-baseline               [1, 240, 20, 20]          PASS                    2  5575.27
+S1-batchx2                [2, 240, 20, 20]          PASS                    0    75.47
 S2-spatial/2              [1, 240, 10, 10]          PASS                    0     0.65
-S3-spatialx1.5            [1, 240, 30, 30]          PASS                    0     0.65
-S4-batchx2-spatial/2      [2, 240, 10, 10]          PASS                    0     0.63
-S5-batchx4                [4, 240, 20, 20]          PASS                    0     0.60
-S6-batchx2(repeat->缓存)    [2, 240, 20, 20]          PASS                    0     0.67
-S7-spatial_min(小桶)        [1, 240, 1, 1]            PASS                    0     0.72
-S8-batchx64(大桶)           [64, 240, 20, 20]         PASS                    0     0.69
+S3-spatialx1.5            [1, 240, 30, 30]          PASS                    0     0.45
+S4-batchx2-spatial/2      [2, 240, 10, 10]          PASS                    0     0.48
+S5-batchx4                [4, 240, 20, 20]          PASS                    0    77.69
+S6-batchx2(repeat->缓存)    [2, 240, 20, 20]          PASS                    0     1.50
+S7-spatial_min(小桶)        [1, 240, 1, 1]            PASS                    0     0.68
+S8-batchx64(大桶)           [64, 240, 20, 20]         PASS                    0    65.42
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -312,15 +313,15 @@ CASE: Det_cases/ppyolo_ppyolo_mbv3_large_coco/SIR_77.py
 inspec (动态编译入口): [-1, 960, -1, -1]
 ------------------------------------------------------------------------------------
 variant                   shape                     status            codegen  cinn_ms
-S0-baseline               [1, 960, 10, 10]          PASS                    2  5506.76
-S1-batchx2                [2, 960, 10, 10]          PASS                    0     1.58
-S2-spatial/2              [1, 960, 5, 5]            PASS                    0     1.02
-S3-spatialx1.5            [1, 960, 15, 15]          PASS                    0     0.93
-S4-batchx2-spatial/2      [2, 960, 5, 5]            PASS                    0     0.82
-S5-batchx4                [4, 960, 10, 10]          PASS                    0     0.99
-S6-batchx2(repeat->缓存)    [2, 960, 10, 10]          PASS                    0     0.98
-S7-spatial_min(小桶)        [1, 960, 1, 1]            PASS                    0     0.96
-S8-batchx64(大桶)           [64, 960, 10, 10]         PASS                    0     1.20
+S0-baseline               [1, 960, 10, 10]          PASS                    2  5391.77
+S1-batchx2                [2, 960, 10, 10]          PASS                    0    66.57
+S2-spatial/2              [1, 960, 5, 5]            PASS                    0     0.77
+S3-spatialx1.5            [1, 960, 15, 15]          PASS                    0     0.58
+S4-batchx2-spatial/2      [2, 960, 5, 5]            PASS                    0     0.57
+S5-batchx4                [4, 960, 10, 10]          PASS                    0    67.39
+S6-batchx2(repeat->缓存)    [2, 960, 10, 10]          PASS                    0     0.78
+S7-spatial_min(小桶)        [1, 960, 1, 1]            PASS                    0     0.61
+S8-batchx64(大桶)           [64, 960, 10, 10]         PASS                    0    66.74
 ------------------------------------------------------------------------------------
 PASS=9  FAIL=0  SKIP=0  (共 9)
 本 case 新增 codegen 事件: 2 (未命中缓存的 group 数)
@@ -350,5 +351,5 @@ PASS=9  FAIL=0  SKIP=0  (共 9)
 [OK  ] PASS=9 FAIL=0 SKIP=0 /9  Det_cases/ppyolo_ppyolo_mbv3_large_coco/SIR_77.py
 ------------------------------------------------------------------------------------
 总计 shape 通过: 90/90，覆盖 10 个模型子图
-全进程 codegen 事件合计: 20（每个 case 各自编译，与 shape 个数无关；源码见 /work/PaddleTest/framework/e2e/PaddleLT_new/cinn_source.cu）
+全进程 codegen 事件合计: 17（每个 case 各自编译，与 shape 个数无关；源码见 /work/PaddleTest/framework/e2e/PaddleLT_new/cinn_source.cu）
 最终判定: 全部通过 (exit 0)

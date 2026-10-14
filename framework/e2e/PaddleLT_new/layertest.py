@@ -259,10 +259,12 @@ class LayerTest(object):
 
 if __name__ == "__main__":
     layerfile = sys.argv[1] if len(sys.argv) > 1 else "layercase/sublayer1000/Det_cases/rcnn_enhance_faster_rcnn_enhance_3x_coco/SIR_107.py" # 子图case路径
-    testing = "yaml/dy^dy2stcinn_eval-dy2st^dy2stcinn_eval_benchmark.yml"
+    testing = "yaml/dy^dy2stcinn_eval_inputspec.yml"
     single_test = LayerTest(title=sys.argv[2] if len(sys.argv) > 2 else "your_name", layerfile=layerfile, testing=testing)
-    # single_test._case_run()
-    single_test._perf_case_run()
+    # PLT_SKIP_PRECISION=1: 跳过 _case_run() 精度阶段 —— nsys 性能采集时不需要先跑精度对比
+    if os.environ.get("PLT_SKIP_PRECISION") != "1":
+        single_test._case_run()
+    # single_test._perf_case_run()
 
     if os.environ.get("PLT_PERF_MODE") == "unit-python":
         import argparse

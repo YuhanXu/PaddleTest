@@ -18,7 +18,7 @@ export MIN_GRAPH_SIZE=0 FLAGS_cinn_debug=1 FLAGS_prim_forward_blacklist=pd_op.dr
 export PLT_DEVICE_ID=0 PLT_GET_NV_MEMORY=False PLT_BM_DB=non-db
 export FRAMEWORK=paddle PLT_SET_DEVICE=gpu
 export LD_LIBRARY_PATH=/usr/lib64:${LD_LIBRARY_PATH:-}
-export PYTHONPATH=/usr/local/lib/python3.10/dist-packages:$BASE
+export PYTHONPATH=$BASE
 cd "$BASE"
 mkdir -p "$LOGS"
 
